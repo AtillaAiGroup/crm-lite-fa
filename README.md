@@ -2,6 +2,13 @@
 
 ![محیط اپ](docs/screenshot.png)
 
+![Demo pipeline by stage](docs/assets/results.svg)
+
+![Architecture](docs/assets/architecture.svg)
+
+*Charts are computed from the built-in demo seed (`atillai-crm demo`), not real
+customer data. Regenerate with `python3 scripts/make_visuals.py`.*
+
 **A Persian-first, zero-dependency mini CRM for small businesses: customers, a
 five-stage sales pipeline, per-customer notes, and dated follow-up reminders
 with an overdue list — CLI and a built-in RTL web UI, all in one SQLite file.**
